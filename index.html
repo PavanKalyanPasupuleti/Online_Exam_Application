@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Online Exam App</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container" id="app">
+    <div class="header">
+      <div class="title">Online Exam</div>
+      <div class="meta">
+        <span class="badge" id="progressBadge">Q 1 / 5</span>
+        <span class="timer" id="timer">15:00</span>
+      </div>
+    </div>
+
+    <div class="content">
+ <aside class="sidebar">
+  <div class="question-text" id="questionText"></div>
+  <div class="options" id="optionsContainer"></div>
+  <div class="controls">
+    <button class="btn" id="prevBtn">Previous</button>
+    <button class="btn" id="nextBtn">Next</button>
+    <button class="btn danger" id="clearBtn">Clear</button>
+    <button class="btn success" id="submitBtn">Submit</button>
+  </div>
+</aside>
+
+<main class="main">
+  <div class="sidebar-title">Question Numbers</div>
+  <div class="grid" id="questionGrid"></div>
+</main>
+
+    </div>
+
+    <div class="footer">
+      <div>Answer and navigate. You can submit anytime.</div>
+      <div id="answeredCount">Answered: 0</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
